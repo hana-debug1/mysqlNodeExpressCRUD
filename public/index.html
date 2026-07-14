@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Add New Product</title>
+</head>
+
+<body>
+
+    <h1>Add New Product</h1>
+
+    <!--
+        When the user clicks "Add Product",
+        the form sends a POST request to:
+
+        http://localhost:3000/add-product
+    -->
+    <form action="/add-product" method="POST">
+
+        <!-- Product Name -->
+        <label for="product_name">Product Name:</label>
+
+        <input
+            type="text"
+            id="product_name"
+            name="product_name"
+            placeholder="Enter product name"
+            required>
+
+        <br><br>
+
+        <!-- Product URL -->
+        <label for="product_url">Product URL:</label>
+
+        <input
+            type="url"
+            id="product_url"
+            name="product_url"
+            placeholder="Enter product URL"
+            required>
+
+        <br><br>
+
+        <!-- Brief Description -->
+        <label for="product_brief_description">
+            Brief Description:
+        </label>
+
+        <input
+            type="text"
+            id="product_brief_description"
+            name="product_brief_description"
+            placeholder="Enter brief description"
+            required>
+
+        <br><br>
+
+        <!-- Full Description -->
+        <label for="product_description">
+            Product Description:
+        </label>
+
+        <br>
+
+        <textarea
+            id="product_description"
+            name="product_description"
+            rows="6"
+            cols="50"
+            placeholder="Enter full product description"
+            required>
+        </textarea>
+
+        <br><br>
+
+        <!-- Product Image -->
+        <label for="product_img">
+            Product Image URL:
+        </label>
+
+        <input
+            type="url"
+            id="product_img"
+            name="product_img"
+            placeholder="Enter image URL"
+            required>
+
+        <br><br>
+
+        <!-- Product Link -->
+        <label for="product_link">
+            Product Link:
+        </label>
+
+        <input
+            type="url"
+            id="product_link"
+            name="product_link"
+            placeholder="Enter product link"
+            required>
+
+        <br><br>
+
+        <!-- Starting Price -->
+        <label for="starting_price">
+            Starting Price:
+        </label>
+
+        <input
+            type="number"
+            id="starting_price"
+            name="starting_price"
+            placeholder="Enter starting price"
+            step="0.01"
+            min="0"
+            required>
+
+        <br><br>
+
+        <!-- Price Range -->
+        <label for="price_range">
+            Price Range:
+        </label>
+
+        <input
+            type="text"
+            id="price_range"
+            name="price_range"
+            placeholder="Example: From $39.95/mo"
+            required>
+
+        <br><br>
+
+        <!-- Submit Button -->
+        <button type="submit">
+            Add Product
+        </button>
+
+    </form>
+
+</body>
+
+</html>
